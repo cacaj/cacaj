@@ -2,8 +2,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=cacaj&label=Profile%20views&color=0e75b6&style=flat" alt="cacaj" /> </p>
 
-- 📝 Workflow at [https://rinascacaj.com](https://rinascacaj.com)
-- 📫 **rinascacaj@gmail.com**
 
 <h3 align="left">Connections:</h3>
 <p align="left">
